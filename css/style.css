@@ -1,0 +1,38 @@
+body {
+    background-color: rgb(249, 249, 212);
+}
+/*---*/
+/*---*/
+.nav-ribbon {
+    background-color: rgba(219, 248, 212, 0.597);
+    padding: 15px;
+    transition: text-shadow 0.3 ease, color 0.3s ease;;
+}
+.nav-name {
+    font-family: 'Dancing Script';
+    font-size: 3rem;
+    padding: 50px;
+    color: blue;
+}
+.nav-links a {
+    background-color: rgb(0, 93, 3);
+    color: white;
+    border-radius: 15%;
+    padding: 10px;
+    margin-left: 2%;
+}
+.nav-links a:hover {
+    background-color: rgb(24, 131, 27);
+    text-shadow: 
+    0 0 5px #00ffc0,
+    0 0 15px #00ffc0,
+    0 0 30px #00ffc0,
+    0 0 60px #00ffc0;
+}
+.active {
+    color: black;
+    
+    background-color: rgb(146, 146, 146);
+}
+/*---*/
+/*---*/
