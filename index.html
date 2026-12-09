@@ -27,17 +27,32 @@
     <!-- Decorative Vines Overlay -->
     <svg class="vine-overlay" viewBox="0 0 1200 300" preserveAspectRatio="none">
         <!-- Main Vine Stem -->
-        <path class="vine-stem" d="M -20,20 Q 300,180 600,60 T 1220,120" />
+        <path class="vine-stem" d="M0,10 Q300,90 600,25 T1200,40" fill="none" stroke="#2d5a27" stroke-width="5" />
+        <path class="vine-stem" d="M0,25 Q400,-10 800,60 T1200,15" fill="none" stroke="#3b7a33" stroke-width="3" />
         
         <!-- Leaves -->
         <path class="vine-leaf" d="M 280,105 C 260,80 290,60 310,95 C 290,115 270,115 280,105 Z" />
         <path class="vine-leaf" d="M 600,60 C 610,30 640,40 620,75 C 600,85 590,75 600,60 Z" />
         <path class="vine-leaf" d="M 920,95 C 900,65 935,55 945,90 C 925,110 910,105 920,95 Z" />
-        
-        <path class="vine-leaf" d="M 280,105 C 260,80 290,60 310,95 C 290,115 270,115 280,105 Z" />
-        <path class="vine-leaf" d="M 600,60 C 610,30 640,40 620,75 C 600,85 590,75 600,60 Z" />
-        <path class="vine-leaf" d="M 920,95 C 900,65 935,55 945,90 C 925,110 910,105 920,95 Z" />
+        <path class="vine-leaf" d="M150,48 Q165,25 185,45 Q165,65 150,48 Z" fill="#4caf50" />
+        <path class="vine-leaf" d="M320,58 Q335,85 355,65 Q335,45 320,58 Z" fill="#2e7d32" />
+        <path class="vine-leaf" d="M580,26 Q595,5 615,25 Q595,45 580,26 Z" fill="#4caf50" />
+        <path class="vine-leaf" d="M810,58 Q830,85 850,60 Q825,45 810,58 Z" fill="#388e3c" />
+        <path class="vine-leaf" d="M1050,35 Q1070,10 1090,35 Q1070,55 1050,35 Z" fill="#4caf50" />
     </svg>
-    <script src="js/script.js"></script>
+    <!-- Background Carousel -->
+    <div class="bg-carousel">
+        <div class="bg-slide active" style="background-image: url('https://lh3.googleusercontent.com/pw/AP1GczOdd9HhpRL90Mm3LsiSksFcS1pF8_-n9ffkDaPMgLOZ6cUTnVckDd9U5SjN4bTWS0bMejc35yiq5lZbDIfoCio4lFRRsNKp5LePHPIBjK8BgwTfgEtNqI3ZE8mbLhtxrb4WiPEBLkyuwOa6k53XixWtmg=w810-h608-s-no-gm?authuser=0');"></div>
+        <div class="bg-slide" style="background-image: url('https://lh3.googleusercontent.com/pw/AP1GczMCcK_7kcDdj9bJkwRAHuxZN1r6C82U0M833OEUM--K_Kuy6DS61dkR5lrAodqUpVGh43gVmdzYRje7M6YoAm5R_JEePm0GbbU-ile--u1_9v8smxwHAi8kMppDhT42-MLhynz3D_Z1ZqhRQq199xCH-Q=w1443-h1083-s-no-gm?authuser=0');"></div>
+        <div class="bg-slide" style="background-image: url('https://photos.google.com/share/AF1QipNCkpWKRVXmZFh-Gj-qcbNvyA2Da0pmxnDZ-oe1NjePH1t-OHRvglUU5VMMzMmPKQ/photo/AF1QipPF8FLIzPa3uDsI-mjkytqOp04tsy0lRfqHRwG0?key=MXZTWlJxTWRmMmxCSTZ5MXBTVjJxb25sR3c2dDln');"></div>
+        <div class="bg-overlay"></div>
+    </div>
+
+    <!-- Foreground Content -->
+    <main class="main-content">
+        <h1>Welcome to My Site</h1>
+        <p>Your main page content sits cleanly on top of the fading photos.</p>
+    </main>
+<script src="./js/script.js"></script>
 </body>
 </html>
