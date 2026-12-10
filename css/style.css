@@ -1,17 +1,29 @@
+:root {
+    --cream:       #FAF4E8;  /* page background */
+    --parchment:   #F0E4CE;  /* alternate sections, cards */
+    --terracotta:  #B5532F;  /* primary accent: buttons, links */
+    --burnt-gold:  #D9962B;  /* highlights, small details */
+    --sage:        #7D8F69;  /* secondary accent: garden feel */
+    --forest:      #3F4A35;  /* footer, dark sections */
+    --ink:         #2E2A25;  /* body text (warm near-black) */
+    --zinc-green:  #2b3c31;
+    --grape-fizz:  #64435f;
+}
+
+
 body {
-    background-color: rgb(249, 249, 212);
-    z-index: 999;
+    background-color: var(--cream);
 }
 /*---*/
 /*---*/
 .nav-ribbon {
-    background-color: rgba(219, 248, 212, 0.597);
+    background-color: var(--sage);
     padding: 15px;
     transition: text-shadow 0.3 ease, color 0.3s ease;
     display: flex;
     position: relative;
     gap: 50px;
-    z-index: 1;
+    z-index: 999;
 }
 .nav-name {
     font-family: 'Dancing Script';
@@ -24,19 +36,19 @@ body {
     
 }
 .nav-links a {
-    background-color: rgb(0, 93, 3);
+    background-color: var(--zinc-green);
     color: white;
     border-radius: 15%;
     padding: 10px;
     
 }
 .nav-links a:hover, .nav-links .active{
-    background-color: rgb(24, 131, 27);
+    background-color: var(--forest);
     text-shadow: 
-    0 0 5px #00ffc0,
-    0 0 15px #00ffc0,
-    0 0 30px #00ffc0,
-    0 0 60px #00ffc0;
+    0 0 5px var(--sage),
+    0 0 15px var(--sage),
+    0 0 30px var(--sage),
+    0 0 60px var(--sage);
 }
 /*---*/
 /*---*/
@@ -108,4 +120,11 @@ body {
 .main-content {
     padding: 2rem;
     max-width: 75%;
+}
+/*---*/
+/*---*/
+.footer-container {
+    z-index: 999;
+    display: flexbox;
+    background-color: var(--sage);
 }
