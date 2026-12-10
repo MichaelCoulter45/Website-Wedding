@@ -1,9 +1,4 @@
-import { defineConfig } from 'vite'
-import tailwindcss from '@tailwindcss/vite'
 
-export default defineConfig({
-    plugins: [tailwindcss()],
-})
 
 /////////////////////////////////////////////////////
 const slides = document.querySelectorAll('.bg-slide');
@@ -16,4 +11,4 @@ function nextSlide() {
 }
 
 // Change image every 5000ms (5 seconds)
-setInterval(nextSlide, 5000);
+setInterval(nextSlide, 10000);
