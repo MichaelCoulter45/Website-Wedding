@@ -1,3 +1,7 @@
+* {
+    box-sizing: border-box; 
+    font-family: 'Dancing Script', cursive;
+}
 :root {
     --cream:       #FAF4E8;  /* page background */
     --parchment:   #F0E4CE;  /* alternate sections, cards */
@@ -9,10 +13,12 @@
     --zinc-green:  #2b3c31;
     --grape-fizz:  #64435f;
 }
-
-
 body {
     background-color: var(--cream);
+    margin: 0;
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
 }
 /*---*/
 /*---*/
@@ -118,13 +124,15 @@ body {
 }
 
 .main-content {
-    padding: 2rem;
     max-width: 75%;
+    color: var(--parchment);
+    margin-inline: auto;
+    flex: 1;
 }
 /*---*/
 /*---*/
 .footer-container {
-    z-index: 999;
-    display: flexbox;
+    display: flex;
     background-color: var(--sage);
+    margin-top: auto;
 }
