@@ -1,6 +1,7 @@
 
 
 /////////////////////////////////////////////////////
+const slide_timer = 10000
 const slides = document.querySelectorAll('.bg-slide');
 let currentSlide = 0;
 
@@ -10,5 +11,7 @@ function nextSlide() {
     slides[currentSlide].classList.add('active');
 }
 
-// Change image every 5000ms (5 seconds)
-setInterval(nextSlide, 10000);
+// Change image every 10000ms (10 seconds)
+if (slides.length > 1) {
+    setInterval(nextSlide, slide_timer);
+}
