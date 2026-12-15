@@ -51,6 +51,9 @@ body {
     color: white;
     border-radius: 8px;
 }
+.nav-links.open {
+    
+}
 .nav-links a:hover, .nav-links .active {
     z-index: -1;
     background-color: var(--forest);
@@ -138,4 +141,8 @@ body {
     display: flex;
     background-color: var(--sage);
     margin-top: auto;
+}
+
+@media ( max-width: 700px) {
+    .nav-ribbon
 }
