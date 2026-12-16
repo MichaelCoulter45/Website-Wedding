@@ -1,6 +1,5 @@
 * {
-    box-sizing: border-box; 
-    font-family: 'Dancing Script', cursive;
+    box-sizing: border-box;
 }
 :root {
     --cream:       #FAF4E8;  /* page background */
@@ -23,39 +22,77 @@ body {
 /*---*/
 /*---*/
 .nav-container {
+    position: relative;
     top: 0;
+    z-index: 0;
 }
 .nav-ribbon {
     background-color: var(--sage);
     padding: 15px;
     display: flex;
-    position: sticky;
     gap: 50px;
-    z-index: 999;
+    flex-wrap: wrap;
+    flex-basis: 100%;
+}
+.nav-toggle {
+    display: none;
+    position: absolute;
+    flex-direction: column;
+    justify-content: space-between;
+    width: 32px;
+    height: 24px;
+    background-color: var(--zinc-green);
+    border: black solid 1px;
+    border-radius: 8px;
+    padding: 0;
+    cursor: pointer;
+}
+.nav-toggle:hover {
+    background-color: var(--forest);
+}
+.nav-toggle:active {
+    transform: scale(0.92);
+}
+/* The 3 horizontal bars */
+.nav-toggle span {
+    display: block;
+    width: 100%;
+    height: 3px;
+    background-color: #1f2937; /* Change to match your nav text color */
+    border-radius: 3px;
+    transition: transform 0.25s ease, opacity 0.25s ease;
+}
+/* Optional: Animate into an 'X' when .open is toggled */
+.nav-toggle.open span:nth-child(1) {
+    transform: translateY(10.5px) rotate(45deg);
+}
+.nav-toggle.open span:nth-child(2) {
+    opacity: 0;
+}
+.nav-toggle.open span:nth-child(3) {
+    transform: translateY(-10.5px) rotate(-45deg);
 }
 .nav-name {
-    font-family: 'Dancing Script';
+    font-family: 'Dancing Script', cursive;
     font-size: 3rem;
     padding: 5px;
     color: rgb(0, 0, 0);
 }
 .nav-links {
+    font-family: 'Dancing Script', cursive;
     display: flex;
     gap: 5px;
     margin-left: auto;
 }
 .nav-links a {
     display: flex;
-    transition: text-shadow 0.1s ease, color 0.3s ease;
+    transition: text-shadow 0.3s ease, background-color 0.3s ease;
     background-color: var(--zinc-green);
     color: white;
+    padding: 10px;
     border-radius: 8px;
 }
-.nav-links.open {
-    
-}
 .nav-links a:hover, .nav-links .active {
-    z-index: -1;
     background-color: var(--forest);
     text-shadow: 
     0 0 5px var(--sage),
@@ -63,18 +100,23 @@ body {
     0 0 30px var(--sage),
     0 0 60px var(--sage);
 }
+.nav-links a:active {
+    transform: scale(0.92);
+}
 /*---*/
 /*---*/
 /* Vine overlay container */
-.vine-overlay {
+.vine-container {
+    position: absolute;
     top: 100%;
     left: 0;
     width: 100%;
-    height: 60px;
+    overflow: hidden;
+    line-height: 0;
     pointer-events: none; /* Lets users click buttons/links behind the vines */
     z-index: 1;
 }
-
+.vine-container { outline: 2px solid red; }
 @keyframes vines_animation {
     from {
         stroke-dashoffset: 1500;
@@ -82,6 +124,11 @@ body {
     to {
         stroke-dashoffset: 0;
     }
+}
+.vine-svg {
+    width: 100%;
+    height: 60px;
+    display: block;
 }
 .vine-stem {
     fill: none;
@@ -92,7 +139,6 @@ body {
     stroke-dashoffset: 1500;
     animation: vines_animation 5s ease-in forwards;
 }
-
 .vine-leaf {
     fill: #4a8c3f;
     stroke: #2d5a27;
@@ -108,30 +154,24 @@ body {
     height: 100%;
     z-index: -1;
 }
-
 .bg-slide {
     position: absolute;
     inset: 0;
-    background-size: cover;
-    background-position: center;
     opacity: 0;
     transition: opacity 1.5s ease-in-out;
 }
-
 .bg-slide.active {
     opacity: 1;
 }
-
 /* Optional dark tint to make foreground text easier to read */
 .bg-overlay {
     position: absolute;
     inset: 0;
     background: rgba(0, 0, 0, 0.45);
 }
-
 .main-content {
     max-width: 75%;
-    color: var(--terracotta);
+    color: var(--cream);
     margin-inline: auto;
     flex: 1;
 }
@@ -142,7 +182,18 @@ body {
     background-color: var(--sage);
     margin-top: auto;
 }
-
 @media ( max-width: 700px) {
-    .nav-ribbon
+    .nav-name {
+        text-align: right;
+    }
+    .nav-toggle {
+        display: flex;
+    }
+    .nav-links {
+        display: none;
+        flex-direction: column;
+    }
+    .nav-links.open {
+        display: flex;
+    }
 }
