@@ -13,7 +13,7 @@
     --grape-fizz:  #64435f;
 }
 body {
-    background-color: var(--parchment);
+    background-color: var(--cream);
     margin: 0;
 }
 /*------------------------------------------------------------------------------------*/
@@ -25,6 +25,8 @@ body {
     display: flex;
     flex-direction: column;
     min-height: 100vh;
+    background-color: var(--parchment);
+    border: 2px solid var(--sage);
 }
 .nav-container {
     position: relative;
@@ -154,6 +156,8 @@ body {
     aspect-ratio: 16 / 9;
     max-height: 60vh;
     overflow: hidden;
+
+    border: 1px solid red;
 }
 .bg-slide {
     position: absolute;
