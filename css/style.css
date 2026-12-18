@@ -114,7 +114,7 @@ body {
 /*------------------------------------------------------------------------------------*/
 /* Vine overlay container */
 .vine-container {
-    position: absolute;
+    position: relative;
     top: 100%;
     left: 0;
     width: 100%;
@@ -153,14 +153,15 @@ body {
 /*------------------------------------------------------------------------------------*/
 .bg-carousel {
     position: relative;
+    display: flex;
+    justify-content: center;
     aspect-ratio: 16 / 9;
-    max-height: 60vh;
+    max-height: 40vh;
     overflow: hidden;
-
-    border: 1px solid red;
 }
 .bg-slide {
     position: absolute;
+    margin: 0 auto;
     inset: 0;
     opacity: 0;
     transition: opacity 1.5s ease-in-out;
@@ -170,9 +171,10 @@ body {
 .bg-slide.active {
     opacity: 1;
 }
+/*------------------------------------------------------------------------------------*/
+/*------------------------------------------------------------------------------------*/
 .main-content {
     color: var(--grape-fizz);
-    margin-top: 5%;
     margin-inline: auto;
     flex: 1;
 }
@@ -181,6 +183,8 @@ body {
 .footer-container {
     display: flex;
     align-items: center;
+    font-family: 'Dancing Script', cursive;
+    color: var(--parchment);
     background-color: var(--sage);
     margin-top: auto;
 }
