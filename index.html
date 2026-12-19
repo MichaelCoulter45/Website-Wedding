@@ -6,6 +6,7 @@
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@400..700&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600&family=Dancing+Script:wght@400..700&family=Lato:wght@400;700&display=swap" rel="stylesheet">
     <title>Home</title>
     <link rel="stylesheet" href="./css/style.css">
 </head>
@@ -27,7 +28,7 @@
             <div class="vine-container">
                 <svg class="vine-svg" viewBox="0 0 1200 40">
                     <!-- Main Vine Stem -->
-                    <g transform="scale(1 0.33)">
+                    <g transform="scale(1 0.40)">
                         <path class="vine-stem" d="M0,10 Q300,60 600,25 T1200,25" fill="none" stroke="#2d5a27" stroke-width="5" pathLength="1"/>
                         <path class="vine-stem" d="M0,25 Q400,-10 800,50 T1200,15" fill="none" stroke="#3b7a33" stroke-width="3" pathLength="1"/>
                     <!-- Leaves -->
@@ -44,21 +45,45 @@
             </div>
         </nav>
         <!-- Background Carousel -->
-        <div class="bg-carousel">
-            <img class="bg-slide active" src="images/us/20261026_145321.jpg">
-            <img class="bg-slide" src="images/us/IMG_4694.jpg" loading="lazy">
-            <img class="bg-slide" src="images/us/IMG_5147.jpg" loading="lazy">
-            <div class="bg-overlay"></div>
+        <div class="carousel">
+            <img class="slide active" src="images/us/20261026_145321.jpg">
+            <img class="slide" src="images/us/IMG_4694.jpg" loading="lazy">
+            <img class="slide" src="images/us/IMG_5147.jpg" loading="lazy">
         </div>
         <!-- Foreground Content -->
         <main class="main-content">
             <h1>Welcome to our website</h1>
             <p>Your main page content sits cleanly on top of the fading photos.</p>
+            
+            <section class="welcome">
+                <h1>Welcome</h1>
+                <p>Short, warm intro, 2-3 sentences, written like you'd say it to a friend.</p>
+            </section>
+
+            <section class="highlights">
+                <article class="card">
+                    <h2>Coming up</h2>
+                    <p>Next event goes here.</p>
+                    <a href="agenda.html">See the agenda</a>
+                </article>
+
+                <article class="card">
+                    <h2>Latest trip</h2>
+                    <p>...</p>
+                    <a href="trips.html">More trips</a>
+                </article>
+                
+                <article class="card">
+                    <h2>Our wedding</h2>
+                    <p>...</p>
+                    <a href="wedding.html">See photos</a>
+                </article>
+            </section>
         </main>
         <!-- Footer -->
-        <div class="footer-container">
-            💘 Megan and Michael
-        </div>
+        <footer class="footer-container">
+            💘 Megan and Michael 2026
+        </footer>
     </div>
     <script src="./js/script.js"></script>
 </body>

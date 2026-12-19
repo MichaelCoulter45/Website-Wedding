@@ -3,7 +3,7 @@
 /////////////////////////////////////////////////////
 // Image carousel on Home page
 const CHANGE_SLIDE_TIMER = 10000;
-const SLIDES = document.querySelectorAll('.bg-slide');
+const SLIDES = document.querySelectorAll('.slide');
 let currentSlide = 0;
 
 function nextSlide() {

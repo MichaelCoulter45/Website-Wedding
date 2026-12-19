@@ -15,7 +15,16 @@
 body {
     background-color: var(--cream);
     margin: 0;
+    font-family: 'Lato', system-ui, sans-serif;
+    color: var(--ink);
+    line-height: 1.6;
+    font-size: 1.1rem;
 }
+h1, h2, h3 { 
+    font-family: 'Cormorant Garamond', Georgia, serif;
+    color: var(--forest);
+}
+
 /*------------------------------------------------------------------------------------*/
 /*------------------------------------------------------------------------------------*/
 .page-container {
@@ -50,6 +59,8 @@ body {
     justify-content: center;
     width: 40px;
     height: 40px;
+    color: white;
+    font-size: 1.4rem;
     background-color: var(--zinc-green);
     border: black solid 1px;
     border-radius: 8px;
@@ -75,7 +86,6 @@ body {
     align-items: center;
     gap: 5px;
     margin-left: auto;
-
 }
 .nav-links a {
     display: flex;
@@ -102,7 +112,7 @@ body {
 /* Vine overlay container */
 .vine-container {
     position: relative;
-    top: 100%;
+    margin-top: -0.75%;
     left: 0;
     width: 100%;
     overflow: hidden;        /* this does the cropping */
@@ -129,7 +139,7 @@ body {
     stroke-linecap: round;
     stroke-dasharray: 1;
     stroke-dashoffset: 1;
-    animation: vines_animation 5s ease-in forwards;
+    animation: vines_animation 10s ease-in forwards;
 }
 .vine-leaf {
     fill: #4a8c3f;
@@ -138,7 +148,7 @@ body {
 }
 /*------------------------------------------------------------------------------------*/
 /*------------------------------------------------------------------------------------*/
-.bg-carousel {
+.carousel {
     position: relative;
     display: flex;
     justify-content: center;
@@ -147,7 +157,7 @@ body {
     min-height: auto;
     overflow: hidden;
 }
-.bg-slide {
+.slide {
     position: absolute;
     max-width: 100%;
     height: 100%;
@@ -160,15 +170,27 @@ body {
     outline: 2px solid black;
     border-radius: 12px;
 }
-.bg-slide.active {
+.slide.active {
     opacity: 1;
 }
 /*------------------------------------------------------------------------------------*/
 /*------------------------------------------------------------------------------------*/
 .main-content {
     color: var(--grape-fizz);
-    margin-inline: auto;
     flex: 1;
+    padding: 1.5rem;
+}
+.highlights {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+    gap: 1.5rem;
+    margin-top: 2rem;
+}
+.card {
+    background: var(--cream);
+    border-radius: 12px;
+    padding: 1.25rem;
+    box-shadow: 0 2px 8px rgb(0 0 0 / 0.1);
 }
 /*------------------------------------------------------------------------------------*/
 /*------------------------------------------------------------------------------------*/
@@ -200,9 +222,6 @@ body {
         font-size: larger;
         background-color: var(--zinc-green);
         z-index: 999;
-    }
-    .nav-links::before {
-        opacity: 0.4;
     }
     .nav-links.open {
         display: flex;
