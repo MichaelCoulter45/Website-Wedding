@@ -53,6 +53,10 @@ h1, h2, h3 {
     flex-wrap: wrap;
     flex-basis: 100%;
 }
+.nav-ribbon button {
+    align-self: center;
+    justify-content: center;
+}
 .nav-toggle {
     display: none;
     position: relative;
