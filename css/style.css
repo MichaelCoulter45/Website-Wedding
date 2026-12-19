@@ -45,9 +45,10 @@ h1, h2, h3 {
 }
 .nav-ribbon {
     position: relative;
+    display: grid;
+    grid-template-columns: 1fr 2fr;
     background-color: var(--sage);
     padding: 15px;
-    display: flex;
     gap: 50px;
     flex-wrap: wrap;
     flex-basis: 100%;
@@ -74,8 +75,9 @@ h1, h2, h3 {
     transform: scale(0.92);
 }
 .nav-name {
+    justify-content: center;
     font-family: 'Dancing Script', cursive;
-    font-size: 3rem;
+    font-size: 2rem;
     padding: 5px;
     color: rgb(0, 0, 0);
 }
