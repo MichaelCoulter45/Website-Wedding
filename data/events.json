@@ -1,0 +1,19 @@
+[
+    {
+        "id": "placeholder-1",
+        "title": "placeholder: Family Dinner",
+        "date": "2027-01-15",
+        "time": "6:00 PM",
+        "location": "Our Place",
+        "description": "Replace this card with a real event."
+    },
+
+    {
+        "id": "placeholder-2",
+        "title": "Placeholder: Game Night",
+        "date": "2027-02-06",
+        "time": "7:30 PM",
+        "location": "TBD",
+        "description": "Replace this too."
+    }
+]
