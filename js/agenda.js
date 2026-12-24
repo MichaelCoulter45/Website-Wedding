@@ -63,7 +63,7 @@ function formatDate(isoDate) {
     const [year, month, day] = isoDate.split('-').map(Number);
     const date = new Date(year, month - 1, day);
     return date.toLocaleDateString('en-US', {
-        weekday: 'long', month: 'long', day: 'numeric', year: 'numeric'
+        weekday: 'long', month: 'short', day: 'numeric', year: 'numeric'
     });
 }
 loadEvents().then(events => console.log(events));
