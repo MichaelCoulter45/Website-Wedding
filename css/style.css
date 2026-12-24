@@ -186,6 +186,10 @@ h1, h2, h3 {
     flex: 1;
     padding: 1.5rem;
 }
+.main-content h1 {
+    justify-self: center;
+    text-decoration: underline;
+}
 .highlights {
     display: grid;
     grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));

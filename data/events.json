@@ -7,7 +7,7 @@
         "location": "Our Place",
         "description": "Replace this card with a real event."
     },
-
+    
     {
         "id": "placeholder-2",
         "title": "Placeholder: Game Night",
@@ -15,5 +15,14 @@
         "time": "7:30 PM",
         "location": "TBD",
         "description": "Replace this too."
+    },
+    
+    {
+        "id": "",
+        "title": "",
+        "date": "",
+        "time": "",
+        "location": "",
+        "description": ""
     }
 ]
