@@ -30,32 +30,39 @@ async function renderEvents() {
         time: 'p',
         location: 'p',
         description: 'p',
+        month: 'span',
+        day: 'span',
     }
     
     for (const event of filteredEvents) {
         const elements = {}
         
+        // Builds each element in eventKey
         for (const [key, tag] of Object.entries(eventKey)) {
             elements[key] = document.createElement(tag);
         }
         
+        
+        // Populates each element with info from the json.
         elements.card.classList.add('card');
         elements.title.textContent = event.title || 'TBA';
         elements.date.textContent = event.date ? formatDate(event.date) : 'TBA';
+        elements.month.textContent = event.date || 'TBA';
+        elements.day.textContent = event.date || 'TBA';
         elements.time.textContent = event.time || 'TBA';
         elements.location.textContent = event.location || 'TBA';
         elements.description.textContent = event.description || 'TBA';
         
         elements.card.append(
             elements.title,
+            elements.month,
+            elements.day,
             elements.date,
             elements.time,
             elements.location,
             elements.description
         );
-        
         list.append(elements.card);
-        
     }
 }
 //////////////////////////////////////////////////////////////////////
