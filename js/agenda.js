@@ -25,13 +25,13 @@ async function renderEvents() {
     
     eventKey = {
         card: 'article',
+        month: 'span',
+        day: 'span',
         title: 'h2',
         date: 'p',
         time: 'p',
         location: 'p',
         description: 'p',
-        month: 'span',
-        day: 'span',
     }
     
     for (const event of filteredEvents) {
@@ -40,23 +40,24 @@ async function renderEvents() {
         // Builds each element in eventKey
         for (const [key, tag] of Object.entries(eventKey)) {
             elements[key] = document.createElement(tag);
+            elements[key].classList.add(key);
         }
         
-        
+        const formattedDate = event.date ? formatDate(event.date) : null;
         // Populates each element with info from the json.
         elements.card.classList.add('card');
         elements.title.textContent = event.title || 'TBA';
-        elements.date.textContent = event.date ? formatDate(event.date) : 'TBA';
-        elements.month.textContent = event.date || 'TBA';
-        elements.day.textContent = event.date || 'TBA';
+        elements.date.textContent = formattedDate ? formattedDate.full : 'TBA';
+        elements.month.textContent = formattedDate ? formattedDate.month : 'TBA';
+        elements.day.textContent = formattedDate ? formattedDate.day : 'TBA';
         elements.time.textContent = event.time || 'TBA';
         elements.location.textContent = event.location || 'TBA';
         elements.description.textContent = event.description || 'TBA';
         
         elements.card.append(
-            elements.title,
             elements.month,
             elements.day,
+            elements.title,
             elements.date,
             elements.time,
             elements.location,
@@ -69,9 +70,16 @@ async function renderEvents() {
 function formatDate(isoDate) {
     const [year, month, day] = isoDate.split('-').map(Number);
     const date = new Date(year, month - 1, day);
-    return date.toLocaleDateString('en-US', {
-        weekday: 'long', month: 'short', day: 'numeric', year: 'numeric'
-    });
+    
+    return {
+        full: date.toLocaleDateString('en-US', {
+            weekday: 'long', month: 'short', day: 'numeric', year: 'numeric'
+        }),
+        weekday: date.toLocaleDateString('en-US', { weekday: 'long'}),
+        month: date.toLocaleDateString('en-US', { month: 'short'}),
+        day: String(day),
+        year: String(year)
+    };
 }
 loadEvents().then(events => console.log(events));
 renderEvents();

@@ -209,7 +209,17 @@ h1, h2, h3 {
     box-shadow: 0 8px 16px rgb(0 0 0 / 0.1);
 }
 .card span {
+    display: block;
+    max-width: auto;
     background-color: var(--burnt-gold);
+    outline: 1px solid black;
+    border-radius: 8px;
+    padding: 4px;
+    border-left: 1px solid var(--terracotta)
+}
+.card .day {
+    font-size: 3rem;
+    background-color: red;
 }
 /*------------------------------------------------------------------------------------*/
 /*------------------------------------------------------------------------------------*/
